@@ -70,3 +70,4 @@ User presets live in `Documents\Native Instruments\Phasis\Presets`, with factory
 Native Instruments and Phasis are trademarks of Native Instruments GmbH. This page is an independent release reference and is not affiliated with or endorsed by the vendor. Feature availability, file paths, and plugin formats may differ between builds, so confirm against your own system and host version.
 
 <!-- m:911644d9b2 -->
+
